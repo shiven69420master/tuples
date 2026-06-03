@@ -1,0 +1,5 @@
+tuple1 = ("P", "Y", "T", "H", "O", "N")
+print(len(tuple1))
+print(tuple1[3])
+print(tuple1[2:6])
+tuple1.pop(3)
